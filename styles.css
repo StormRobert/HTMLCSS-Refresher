@@ -1,0 +1,157 @@
+:root {
+  --bg: #0a0e27;
+  --text: #e0e6ed;
+  --muted: #8892a8;
+  --accent: #667eea;
+  --gap: 16px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: #fff;
+  color: var(--text);
+  line-height: 1.6;
+}
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+.header {
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 24px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #000;
+}
+.nav {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+}
+.nav a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav a:hover {
+  color: var(--accent);
+}
+.hero {
+  padding: 60px 0;
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e0e6ed 100%);
+}
+.hero h2 {
+  margin: 0 0 12px;
+  font-size: 2rem;
+  color: #000;
+}
+.hero p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+.projects {
+  padding: 48px 0;
+}
+.projects .wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+}
+.card {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+.card-image {
+  height: 160px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.card-body {
+  padding: 24px;
+}
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  color: #000;
+}
+.card p {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+.tags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tags li {
+  background: #f0f0f0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #666;
+}
+.about {
+  padding: 48px 0;
+  background: #f9f9f9;
+}
+.about h2 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+  color: #000;
+}
+.about p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+.about p:last-child {
+  margin: 0;
+}
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 24px 0;
+  text-align: center;
+  margin-top: 48px;
+}
+.footer p {
+  margin: 0;
+}
+@media (min-width: 640px) {
+  .projects .wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .projects .wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
